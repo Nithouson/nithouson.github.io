@@ -19,7 +19,7 @@ I enjoy [Project Euler](http://www.projecteuler.net/), a set of problems that co
 
 ## Puzzle
 I am a puzzle enthusiast and author. I take part in puzzle contests such as [LMI Puzzle Ramayan](https://logicmastersindia.com/) and [WPF Puzzle Grand Prix](https://gp.worldpuzzle.org/). Some of my favorite puzzle genres include *Kakuro*, *Shikaku*, *Yajilin*, *Heyawake* and *Spiral Galaxies*.     
-[AutoSphinx](https://github.com/Nithouson/AutoSphinx) is a software project to create various genres of puzzles. Currently it supports 9*9 Standard Sudoku with given clue positions. Some of my authored puzzles are in [PuzzleExpo](https://logicmastersindia.com/players/sinesloop/expo).    
+[AutoSphinx](https://github.com/Nithouson/AutoSphinx) is a software project to support creation of various genres of puzzles. Currently it supports 9*9 Standard Sudoku with given clue positions. Some of my authored puzzles are in [PuzzleExpo](https://logicmastersindia.com/players/sinesloop/expo).    
 I also take part in puzzle hunts and jigsaw puzzle competitions.   
 
 Selected events: 
